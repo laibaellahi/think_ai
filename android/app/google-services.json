@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981557838369",
+    "project_id": "laiba-chatbot",
+    "storage_bucket": "laiba-chatbot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981557838369:android:080f9409c3c34326db1960",
+        "android_client_info": {
+          "package_name": "com.example.chat_bot_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVcCmyY1T9FsvEHXfvpu04MstkxgTpwHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
